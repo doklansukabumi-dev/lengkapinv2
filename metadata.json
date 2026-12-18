@@ -1,0 +1,6 @@
+{
+  "name": "Portal Layanan Dokumen Imigrasi",
+  "description": "Portal layanan pengiriman data dan kelengkapan berkas persyaratan keimigrasian dengan sinkronisasi Google Spreadsheet, Drive otomatis, penyesuaian ukuran A4, dan cetak otomatis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
